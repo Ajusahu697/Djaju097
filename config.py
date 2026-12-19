@@ -1,13 +1,13 @@
 # API Keys
 OTP_INDIA_API_KEY = "c7eb1d1c86327105b1e3fb7855d27f64c74609da9762f14f"
 FOUR_SIM_API_KEY = "b35000de7ade8dcda3a636d143e86d41"
-OTPDOCTOR_API_KEY = "peoedizjb7jqmday8iuml9r456ljyd62"
+OTPDOCTOR_API_KEY = "nnlme3u5ezqb7u2val9gpe1kt3dg7kd9"
 TEMPOTP_API_KEY = "bef6c0470508e2ab3377ebca62129d0e"
 TEMPORASMS_API_KEY = "ad74bdcf858b8324973ea4a0f03504067877"
 
 # SpyEye
 BASE_URL = "https://spyeyeloots4.online/up_yonoV3/"
-SPYEYE_API_KEY = "TBRWBDEEPFRND7WYB"
+SPYEYE_API_KEY = "TBRRITESH6E35G"
 
 # License (Safety ke liye rakha hai agar code import kare)
 
